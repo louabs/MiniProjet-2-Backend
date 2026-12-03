@@ -1,3 +1,5 @@
+import { PartsModule } from './parts/parts.module';
+import { DevicesModule } from './devices/devices.module';
 import { Module } from '@nestjs/common';
 import { ConfigModule, ConfigService } from '@nestjs/config';
 import { TypeOrmModule } from '@nestjs/typeorm';
@@ -53,6 +55,11 @@ import { AuthModule } from './auth/auth.module';
 
     // Module mta3 authentication kif login w gestion mta3 l'accès
     AuthModule,
+    // Module mta3 gestion des pièces de rechange
+    PartsModule,
+
+    // Module mta3 gestion des appareils
+    DevicesModule,
   ],
 })
 export class AppModule {}
