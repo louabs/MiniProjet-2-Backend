@@ -5,9 +5,10 @@ import { ConfigModule, ConfigService } from '@nestjs/config';
 import { TypeOrmModule } from '@nestjs/typeorm';
 import { UsersModule } from './users/users.module';
 import { AuthModule } from './auth/auth.module';
-
+import { InterventionsModule } from './interventions/interventions.module';
 @Module({
   imports: [
+    InterventionsModule,
     // Na3mlou configuration lel projet w na9raw les variables men fichier .env
     ConfigModule.forRoot({
       // N5aliw les variables de configuration disponibles fi projet lkol
